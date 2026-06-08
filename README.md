@@ -28,7 +28,32 @@ Le chemin aller puis le chemin retour sont calculés séparément.
 ## Utilisation
 
 ```bash
+# Résoudre une carte
 python main.py carte.txt
+
+# Résoudre et afficher le chemin sur la carte
+python main.py carte.txt --visualize
+
+# Afficher l'aide
+python main.py --help
+```
+
+Exemple de visualisation pour `carte.txt` :
+
+```
+. 2 P 1
+↑ ← 9 P
+W O P 1
+1 3 2 5
+```
+
+Les flèches `↑ ↓ ← →` indiquent les déplacements, `⇑ ⇓ ⇐ ⇒` les tirs de flèches.
+
+## Tests
+
+```bash
+pip install pytest
+pytest tests/ -v
 ```
 
 ## Cartes de test
